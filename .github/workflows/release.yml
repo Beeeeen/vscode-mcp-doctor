@@ -37,6 +37,8 @@ jobs:
         run: |
           if [ -z "$VSCE_PAT" ]; then
             echo "VSCE_PAT not set; skipping VS Code Marketplace publish."
+            echo "Manual path: download the .vsix from this release and upload it at"
+            echo "https://marketplace.visualstudio.com/manage/publishers/beeeeen"
             exit 0
           fi
           npx vsce publish --no-dependencies -p "$VSCE_PAT"
