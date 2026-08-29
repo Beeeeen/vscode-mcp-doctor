@@ -1,0 +1,71 @@
+{
+  "name": "mcp-doctor",
+  "displayName": "MCP Doctor",
+  "description": "Find out why your MCP servers won't connect - without leaving VS Code. Lints MCP config files as you type (placeholder API keys, commands that won't resolve, arguments pasted into the command string) and diagnoses every configured server across Claude Desktop, Claude Code, Cursor, Windsurf and VS Code on demand.",
+  "version": "0.1.0",
+  "publisher": "beeeeen",
+  "author": "Ben Yang <ben@yangjiawei.com>",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Testing",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "model context protocol",
+    "mcp server",
+    "diagnostics",
+    "troubleshooting",
+    "claude",
+    "claude desktop",
+    "claude code",
+    "cursor",
+    "failed to connect"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Beeeeen/vscode-mcp-doctor.git"
+  },
+  "homepage": "https://github.com/Beeeeen/vscode-mcp-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/Beeeeen/vscode-mcp-doctor/issues"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "mcpDoctor.diagnose",
+        "title": "MCP Doctor: Diagnose MCP Servers"
+      },
+      {
+        "command": "mcpDoctor.showReport",
+        "title": "MCP Doctor: Show Last Report"
+      }
+    ]
+  },
+  "scripts": {
+    "check": "tsc -p tsconfig.json --noEmit",
+    "build": "npm run check && esbuild src/extension.ts --bundle --outfile=dist/extension.js --format=cjs --platform=node --external:vscode --minify-whitespace",
+    "test": "tsc -p tsconfig.test.json && node -e \"require('fs').writeFileSync('out-test/package.json','{\\\"type\\\":\\\"module\\\"}')\" && node --test",
+    "package": "npm run build && vsce package --no-dependencies",
+    "vscode:prepublish": "npm run build"
+  },
+  "dependencies": {
+    "mcp-wtf": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.0.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.0"
+  }
+}
