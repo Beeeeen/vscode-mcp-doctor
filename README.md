@@ -42,7 +42,7 @@ Missing modules, packages that don't exist on npm or PyPI, ports held by zombie 
 
 ## Under the hood
 
-The engine is [mcp-wtf](https://github.com/Beeeeen/mcp-wtf) (`npx mcp-wtf` for the terminal version), part of an MCP toolchain with [context-xray](https://github.com/Beeeeen/context-xray) — what your servers cost per request — and [mcp-probe](https://github.com/Beeeeen/mcp-probe) — CI conformance tests for server authors.
+The engine is [mcp-wtf](https://github.com/Beeeeen/mcp-wtf) (`npx mcp-wtf` for the terminal version). The same package also measures what your servers cost per request (`npx mcp-wtf cost`) and runs conformance tests for server authors (`npx mcp-wtf test`).
 
 ## Newsletter
 
