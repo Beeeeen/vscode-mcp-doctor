@@ -17,7 +17,7 @@ Static checks only — typing in an editor never launches a server process.
 
 ## One command to diagnose everything
 
-**`MCP Doctor: Diagnose MCP Servers`** (or click the `MCP` status-bar item) finds every server configured across **Claude Desktop, Claude Code, Cursor, Windsurf, VS Code and this workspace**, launches each one exactly the way its host would — or opens a real connection to remote servers — and reports what is wrong with the fix:
+**`MCP Doctor: Diagnose MCP Servers`** (or click the `MCP` status-bar item) finds every server configured across **Claude Desktop, Claude Code, Codex CLI, Cursor, Windsurf, VS Code, Gemini CLI, Cline, Roo Code, Zed and this workspace**, launches each one exactly the way its host would — or opens a real connection to remote servers — and reports what is wrong with the fix:
 
 ```
   DEAD  crashy  Claude Code
