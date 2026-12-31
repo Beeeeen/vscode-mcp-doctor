@@ -37,7 +37,7 @@ Missing modules, packages that don't exist on npm or PyPI, ports held by zombie 
 ## Safety
 
 - **Never invokes a tool.** Diagnosis connects, performs the MCP handshake, lists tools, disconnects.
-- **Never prints a secret.** Findings name the offending env *key*; values are redacted everywhere.
+- **Credentials are masked.** Findings name the offending *key*, not the value, and anything in the report that comes from your configs or looks like a credential is masked. A server can still print a secret that looks like ordinary text, so read a report before you post it.
 - Nothing leaves your machine. No telemetry, no accounts.
 
 ## Under the hood

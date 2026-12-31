@@ -2,7 +2,7 @@
   "name": "mcp-doctor",
   "displayName": "MCP Doctor",
   "description": "Find out why your MCP servers won't connect - without leaving VS Code. Lints MCP config files as you type (placeholder API keys, commands that won't resolve, arguments pasted into the command string) and diagnoses every configured server across Claude Desktop, Claude Code, Codex CLI, Cursor, Windsurf, VS Code, Gemini CLI, Cline, Roo Code and Zed on demand.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "beeeeen",
   "author": "Ben Yang <ben@yangjiawei.com>",
   "license": "MIT",
@@ -59,7 +59,7 @@
     "vscode:prepublish": "npm run build"
   },
   "dependencies": {
-    "mcp-wtf": "^0.3.0"
+    "mcp-wtf": "^0.3.3"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
